@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:stretchColumns="1">
+
+    <TableRow>
+        <TextView
+            android:textSize="18sp"
+            android:padding="8dp"
+            android:text="Nom:" />
+        <EditText
+            android:id="@+id/editNom"
+            android:inputType="textPersonName" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:textSize="18sp"
+            android:padding="8dp"
+            android:text="Edat:" />
+        <EditText
+            android:id="@+id/editEdat"
+            android:inputType="number" />
+    </TableRow>
+
+    <TableRow>
+        <Button
+            android:id="@+id/button"
+            android:layout_span="2"
+            android:textAllCaps="false"
+            android:text="Enviar" />
+    </TableRow>
+
+</TableLayout>

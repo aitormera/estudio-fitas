@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:stretchColumns="*">
+
+    <TextView
+        android:id="@+id/textView"
+        android:textSize="28sp"
+        android:padding="8dp"
+        android:text="" />
+
+    <TableRow>
+        <Button
+            android:id="@+id/b1"
+            android:textAllCaps="false"
+            android:text="1" />
+        <Button
+            android:id="@+id/b2"
+            android:textAllCaps="false"
+            android:text="2" />
+        <Button
+            android:id="@+id/b3"
+            android:textAllCaps="false"
+            android:text="3" />
+    </TableRow>
+
+    <TableRow>
+        <Button
+            android:id="@+id/b4"
+            android:textAllCaps="false"
+            android:text="4" />
+        <Button
+            android:id="@+id/b5"
+            android:textAllCaps="false"
+            android:text="5" />
+        <Button
+            android:id="@+id/b6"
+            android:textAllCaps="false"
+            android:text="6" />
+    </TableRow>
+
+    <TableRow>
+        <Button
+            android:id="@+id/b7"
+            android:textAllCaps="false"
+            android:text="7" />
+        <Button
+            android:id="@+id/b8"
+            android:textAllCaps="false"
+            android:text="8" />
+        <Button
+            android:id="@+id/b9"
+            android:textAllCaps="false"
+            android:text="9" />
+    </TableRow>
+
+    <TableRow>
+        <Button
+            android:id="@+id/b0"
+            android:layout_span="2"
+            android:textAllCaps="false"
+            android:text="0" />
+        <Button
+            android:id="@+id/bC"
+            android:textAllCaps="false"
+            android:text="C" />
+    </TableRow>
+
+</TableLayout>

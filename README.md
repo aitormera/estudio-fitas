@@ -76,3 +76,10 @@ Chuletas de Kotlin + Android (Views/XML) para las fites de Aplicacions Mòbils.
 | 47 | Adivina el número con Dialog al acertar | `chuletas/07-dialogs.md` | `proyectos/47-dialog-endevina-numero/` |
 | 48 | Elegir fecha (DatePickerDialog) | `chuletas/07-dialogs.md` | `proyectos/48-dialog-fecha-datepicker/` |
 | 49 | Elegir hora (TimePickerDialog) | `chuletas/07-dialogs.md` | `proyectos/49-dialog-hora-timepicker/` |
+| 50 | Formulario en tabla (etiqueta + campo) | `chuletas/08-tablelayout.md` | `proyectos/50-table-formulario/` |
+| 51 | Login en tabla | `chuletas/08-tablelayout.md` | `proyectos/51-table-login/` |
+| 52 | Calculadora en tabla | `chuletas/08-tablelayout.md` | `proyectos/52-table-calculadora/` |
+| 53 | Teclado numérico (rejilla de botones) | `chuletas/08-tablelayout.md` | `proyectos/53-table-teclado-numerico/` |
+| 54 | Tres en raya (3x3 botones) | `chuletas/08-tablelayout.md` | `proyectos/54-table-tres-en-raya/` |
+| 55 | Tabla de datos (solo mostrar) | `chuletas/08-tablelayout.md` | `proyectos/55-table-datos-fija/` |
+| 56 | Añadir filas a la tabla desde código | `chuletas/08-tablelayout.md` | `proyectos/56-table-anadir-filas/` |
