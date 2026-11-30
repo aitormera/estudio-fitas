@@ -62,3 +62,17 @@ Chuletas de Kotlin + Android (Views/XML) para las fites de Aplicacions Mòbils.
 | 33 | Botones + y − con un TextView | `chuletas/04-ejercicios-botones.md` | `proyectos/33-sumar-restar-textview/` |
 | 34 | Dos botones: Mostrar y Borrar | `chuletas/04-ejercicios-botones.md` | `proyectos/34-dos-botones-mostrar-borrar/` |
 | 35 | Cambiar el texto del botón / alternar | `chuletas/04-ejercicios-botones.md` | `proyectos/35-cambiar-texto-boton/` |
+| 36 | Dialog básico: "Has escrit ..." (Fita 0 con Dialog) | `chuletas/07-dialogs.md` | `proyectos/36-dialog-basico-has-escrit/` |
+| 37 | Dialog Sí / No con Toast según la respuesta | `chuletas/07-dialogs.md` | `proyectos/37-dialog-si-no/` |
+| 38 | Dialog con 3 botones (Sí / No / Potser) | `chuletas/07-dialogs.md` | `proyectos/38-dialog-tres-botones/` |
+| 39 | Confirmar antes de borrar | `chuletas/07-dialogs.md` | `proyectos/39-dialog-confirmar-borrar/` |
+| 40 | Resultado en un Dialog (par / impar) | `chuletas/07-dialogs.md` | `proyectos/40-dialog-resultado-par-impar/` |
+| 41 | Dialog con lista de opciones | `chuletas/07-dialogs.md` | `proyectos/41-dialog-lista-opciones/` |
+| 42 | Dialog con una sola opción marcada (radio) | `chuletas/07-dialogs.md` | `proyectos/42-dialog-radio-single-choice/` |
+| 43 | Dialog con varias opciones marcables (checkbox) | `chuletas/07-dialogs.md` | `proyectos/43-dialog-checkbox-multi-choice/` |
+| 44 | Dialog que pide un texto (EditText dentro) | `chuletas/07-dialogs.md` | `proyectos/44-dialog-con-edittext/` |
+| 45 | Dialog que no se cierra tocando fuera | `chuletas/07-dialogs.md` | `proyectos/45-dialog-no-cancelable/` |
+| 46 | Dialog al abrir la app | `chuletas/07-dialogs.md` | `proyectos/46-dialog-al-abrir-app/` |
+| 47 | Adivina el número con Dialog al acertar | `chuletas/07-dialogs.md` | `proyectos/47-dialog-endevina-numero/` |
+| 48 | Elegir fecha (DatePickerDialog) | `chuletas/07-dialogs.md` | `proyectos/48-dialog-fecha-datepicker/` |
+| 49 | Elegir hora (TimePickerDialog) | `chuletas/07-dialogs.md` | `proyectos/49-dialog-hora-timepicker/` |
