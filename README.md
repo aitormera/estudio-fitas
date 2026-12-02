@@ -83,3 +83,5 @@ Chuletas de Kotlin + Android (Views/XML) para las fites de Aplicacions Mòbils.
 | 54 | Tres en raya (3x3 botones) | `chuletas/08-tablelayout.md` | `proyectos/54-table-tres-en-raya/` |
 | 55 | Tabla de datos (solo mostrar) | `chuletas/08-tablelayout.md` | `proyectos/55-table-datos-fija/` |
 | 56 | Añadir filas a la tabla desde código | `chuletas/08-tablelayout.md` | `proyectos/56-table-anadir-filas/` |
+| 57 | Ranking con scroll (añadir jugadores) | `chuletas/09-ranking-scroll.md` | `proyectos/57-ranking-scroll-afegir/` |
+| 58 | Ranking con scroll (30 jugadores aleatorios) | `chuletas/09-ranking-scroll.md` | `proyectos/58-ranking-scroll-aleatori/` |
