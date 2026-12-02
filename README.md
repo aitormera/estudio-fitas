@@ -85,3 +85,4 @@ Chuletas de Kotlin + Android (Views/XML) para las fites de Aplicacions Mòbils.
 | 56 | Añadir filas a la tabla desde código | `chuletas/08-tablelayout.md` | `proyectos/56-table-anadir-filas/` |
 | 57 | Ranking con scroll (añadir jugadores) | `chuletas/09-ranking-scroll.md` | `proyectos/57-ranking-scroll-afegir/` |
 | 58 | Ranking con scroll (30 jugadores aleatorios) | `chuletas/09-ranking-scroll.md` | `proyectos/58-ranking-scroll-aleatori/` |
+| 59 | Filas con bucle + scroll ("Fila 1" ... "Fila 50") | `chuletas/09-ranking-scroll.md` | `proyectos/59-filas-bucle-scroll/` |
